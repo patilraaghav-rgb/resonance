@@ -1,9 +1,1 @@
 # resonance
-# resonance
-# resonance
-# resonance
-# resonance
-# resonance
-# resonance
-# resonance
-# resonance
